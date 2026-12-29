@@ -1,0 +1,7 @@
+edge [-116358677624, -116358677623] in 10^-12
+interior [1333333333333, 1333333333334] in 10^-12
+step [2410006987960, 2410006987961] in 10^-12
+coefficient [3669264086432, 3669264086433] in 10^-12
+eight shifted certificates rejected
+60 Ward identities and rank tests passed with 60 reversed signs rejected
+edge, interior, three truncated ramps and three Barnes evaluations passed
